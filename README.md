@@ -18,7 +18,7 @@
 <p align="center">
   <a href="mailto:manasyadav2013@gmail.com"><img src="https://img.shields.io/badge/Email-manasyadav2013%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
   <!-- LinkedIn link yahan daalo: apna profile URL replace karo -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-8C7BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/manas-yadav-7b27031a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-8C7BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
 </p>
 
 <br/>
