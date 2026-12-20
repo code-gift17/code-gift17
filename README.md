@@ -63,16 +63,8 @@
 <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-gift17&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
-🐍 Contribution Graph
+🐍 GitHub Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=code-gift17&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=code-gift17&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" />
-</p>
-
-<p align="center">
-<b>⚡ Building the Future with AI, One Innovation at a Time.</b>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
 </p>
