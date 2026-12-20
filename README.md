@@ -66,5 +66,5 @@
 🐍 GitHub Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=code-gift17&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
+<img src="https://ghchart.rshah.org/38bdae/code-gift17" alt="GitHub Contribution Graph" width="100%"/>
 </p>
