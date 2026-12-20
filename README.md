@@ -1,17 +1,78 @@
-# 💫 About Me:
-Hi 👋, I'm Manas Yadav!<br><br>🚀 AI Engineer | Data Scientist | Data Engineer<br><br>I build intelligent AI applications, Agentic AI systems, RAG-based solutions, and scalable data engineering pipelines.<br><br>💻 Tech Stack: Python | ML | GenAI | LangChain | LangGraph | RAG | SQL | Azure | Databricks | Power BI<br><br>🤖 Currently exploring Agentic AI, Multi-Agent Systems & LLM-powered applications.<br><br>🌱 Turning ideas into impactful AI solutions!
+👋 Hi, I'm Manas Yadav
+🚀 AI Engineer | Generative AI | Agentic AI | Data Engineering
 
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Developing+Autonomous+AI+Agents;Engineering+Advanced+RAG+Pipelines;Transforming+Data+Into+Intelligence" />
+</p>
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manasyadav2013@gmail.com) 
+💫 About Me
+🤖 AI Engineer passionate about building intelligent and scalable AI applications.
+🧠 Experienced in Generative AI, Agentic AI, LLMs, RAG & Multi-Agent Systems.
+⚡ Building autonomous AI agents using Gemini LLM and LangGraph.
+🔍 Experienced in hybrid retrieval, semantic search, document intelligence and hallucination mitigation.
+☁️ 3+ years of combined experience in AI, Data Engineering & Data Science.
+📊 Experienced in building scalable data pipelines using Azure, Databricks, PySpark & SQL.
+🎯 Focused on developing production-ready AI solutions that solve real-world problems.
+🌱 Constantly exploring advanced LLM architectures, AI automation and intelligent systems.
+💻 Tech Stack
+🐍 Programming & Data Science
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<p>
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github" />
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+🤖 AI / ML / Generative AI
 
----
-[![](https://komarev.com/ghpvc/?username=code-gift17&icon=0&color=0)](https://visitcount.itsvg.in)
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+<img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agentic%20AI-00BFA6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-FF4B4B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FAISS-005571?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" />
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+☁️ Cloud & Data Engineering
+
+<p>
+<img src="https://skillicons.dev/icons?i=azure,databricks" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge" />
+</p>
+
+📊 Analytics & Visualization
+
+<p>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge" />
+</p>
+
+📈 GitHub Analytics
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=code-gift17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=code-gift17&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-gift17&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+🐍 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=code-gift17&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=code-gift17&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" />
+</p>
+
+<p align="center">
+<b>⚡ Building the Future with AI, One Innovation at a Time.</b>
+</p>
