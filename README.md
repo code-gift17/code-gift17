@@ -134,17 +134,12 @@ flowchart LR
 ## `> github --analytics`
 
 <p align="center">
-  <img height="195" src="https://github-readme-stats.vercel.app/api?username=code-gift17&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&icon_color=8C7BFF&ring_color=00D9FF&border_radius=14&include_all_commits=true" alt="GitHub stats" />
-  <img height="195" src="https://streak-stats.demolab.com?user=code-gift17&hide_border=true&background=0D1117&ring=00D9FF&fire=8C7BFF&currStreakLabel=00D9FF&currStreakNum=E7ECFF&sideNums=E7ECFF&sideLabels=8F99C4&dates=8F99C4&border_radius=14" alt="GitHub streak" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=code-gift17&theme=tokyonight" alt="Profile details" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=code-gift17&theme=tokyonight" alt="Repos per language" />
 </p>
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=code-gift17&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=8&border_radius=14" alt="Top languages" />
-  <img height="165" src="https://github-profile-trophy.vercel.app/?username=code-gift17&theme=onedark&no-frame=true&no-bg=true&row=1&column=4&margin-w=10" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=code-gift17&bg_color=0D1117&color=00D9FF&line=8C7BFF&point=FFFFFF&area=true&area_color=8C7BFF&hide_border=true&radius=14&custom_title=Contribution%20Activity" width="100%" alt="Activity graph" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=code-gift17&theme=tokyonight" alt="Most commit language" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=code-gift17&theme=tokyonight" alt="Stats" />
 </p>
 
 ### 🐍 Contribution snake
